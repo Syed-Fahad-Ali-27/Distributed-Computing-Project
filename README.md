@@ -21,8 +21,7 @@ Group Members: <Add 4 Student Names Here>
    ```
 2. Install dependencies:
    ```bash
-   pip install torch torchvision --index-url [https://download.pytorch.org/whl/cpu](https://download.pytorch.org/whl/cpu)
-   pip install matplotlib
+   pip install torch torchvision matplotlib numpy
    ```
 
 ## Commands to Reproduce Results
